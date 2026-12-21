@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TIMBEDRA AI provides intelligent AI, automation, cloud, software and digital solutions for businesses.">
+<title>TIMBEDRA AI | Intelligent Solutions</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#06152f;
+  --blue:#0066ff;
+  --cyan:#00e5ff;
+  --purple:#873cff;
+  --white:#f7fbff;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Inter,Arial,sans-serif;
+  color:var(--white);
+  background:var(--navy);
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+.container {width:min(1180px,92%);margin:auto}
+header {
+  position:sticky;top:0;z-index:10;
+  background:rgba(4,17,40,.94);
+  border-bottom:1px solid rgba(0,229,255,.2);
+  backdrop-filter:blur(12px);
+}
+.nav {
+  min-height:88px;display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
+}
+.brand {display:flex;align-items:center;gap:12px}
+.brand-icon {
+  width:55px;height:55px;border-radius:50%;
+  display:grid;place-items:center;
+  border:2px solid var(--cyan);
+  color:var(--cyan);font-size:32px;font-weight:800;
+  box-shadow:0 0 18px rgba(0,229,255,.4);
+}
+.brand-name {font-size:25px;font-weight:800;letter-spacing:1px}
+.brand-name span {color:var(--cyan)}
+.brand small {display:block;font-size:11px;color:#c4d7ef}
+nav {display:flex;align-items:center;gap:27px}
+nav a {font-size:14px;font-weight:600}
+nav a:hover {color:var(--cyan)}
+.price {
+  padding:11px 20px;border-radius:30px;
+  border:1px solid var(--purple);
+  background:linear-gradient(110deg,#4512a8,#003c8f);
+  box-shadow:0 0 16px rgba(135,60,255,.35);
+  font-weight:800;white-space:nowrap;
+}
+.price span {color:var(--cyan)}
+.hero {
+  padding:85px 0 75px;
+  background:
+  radial-gradient(ellipse at 80% 40%,rgba(0,102,255,.25),transparent 38%),
+  radial-gradient(ellipse at 10% 90%,rgba(0,229,255,.12),transparent 40%);
+}
+.hero-grid {
+  display:grid;grid-template-columns:1.15fr .85fr;
+  align-items:center;gap:35px;
+}
+.hero h1 {font-size:clamp(38px,5.2vw,66px);line-height:1.08;margin-bottom:20px}
+.hero h1 span {color:var(--cyan)}
+.hero p {font-size:18px;color:#d4e2f5;max-width:580px;margin-bottom:28px}
+.primary-btn {
+  display:inline-block;padding:14px 26px;border-radius:30px;
+  background:linear-gradient(100deg,#00c9e8,#00e5ff);
+  color:#03172e;font-weight:800;
+  box-shadow:0 0 22px rgba(0,229,255,.3);
+}
+.primary-btn:hover {transform:translateY(-2px)}
+.visual {
+  min-height:330px;display:grid;place-items:center;
+}
+.orbit {
+  width:270px;height:270px;border-radius:50%;
+  display:grid;place-items:center;
+  border:2px solid var(--cyan);
+  box-shadow:0 0 35px rgba(0,229,255,.4),inset 0 0 30px rgba(0,102,255,.25);
+  position:relative;
+}
+.orbit:before,.orbit:after {
+  content:"";position:absolute;border:2px solid var(--purple);
+  width:320px;height:100px;border-radius:50%;
+  transform:rotate(-28deg);
+}
+.orbit:after {border-color:var(--cyan);transform:rotate(55deg);width:300px}
+.orbit strong {font-size:150px;color:var(--cyan);text-shadow:0 0 25px var(--blue);z-index:1}
+.section {padding:65px 0}
+.section-title {text-align:center;font-size:32px;margin-bottom:12px}
+.section-sub {text-align:center;color:#b8cbe2;margin:0 auto 35px;max-width:650px}
+.services {
+  display:grid;grid-template-columns:repeat(5,1fr);gap:16px;
+}
+.service-card {
+  padding:24px 18px;border-radius:22px;
+  background:linear-gradient(145deg,#0b2850,#06152f);
+  border:1px solid rgba(0,229,255,.65);
+  box-shadow:0 0 15px rgba(0,102,255,.12);
+  transition:.25s;
+}
+.service-card:hover {transform:translateY(-6px);box-shadow:0 0 22px rgba(0,229,255,.2)}
+.service-icon {font-size:35px;color:var(--cyan);margin-bottom:12px}
+.service-card h3 {font-size:17px;line-height:1.3;margin-bottom:12px}
+.service-card p {font-size:13px;color:#c8d8eb}
+.cloud {
+  background:linear-gradient(110deg,rgba(0,102,255,.15),rgba(135,60,255,.12));
+  border-top:1px solid rgba(0,229,255,.2);
+  border-bottom:1px solid rgba(0,229,255,.2);
+}
+.partners {display:flex;justify-content:center;gap:55px;flex-wrap:wrap;align-items:center;margin-top:28px}
+.partner {font-size:25px;font-weight:800;color:#fff}
+.partner span {color:var(--cyan)}
+.why-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why-card {padding:25px;border:1px solid #164b7a;border-radius:18px;background:#0a2040}
+.why-card h3 {color:var(--cyan);margin-bottom:8px}
+.why-card p {color:#c5d6ea;font-size:14px}
+.contact {
+  text-align:center;
+  background:radial-gradient(ellipse at center,rgba(0,102,255,.2),transparent 65%);
+}
+.contact p {color:#c8d8eb;margin:10px auto 25px}
+footer {
+  border-top:1px solid rgba(0,229,255,.25);
+  padding:25px 0;color:#b8cbe2;font-size:13px;
+}
+.footer-inner {display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.domain {color:var(--cyan)}
+@media(max-width:900px) {
+  nav {gap:13px}
+  .services {grid-template-columns:repeat(2,1fr)}
+  .hero-grid {grid-template-columns:1fr}
+  .visual {min-height:270px}
+}
+@media(max-width:600px) {
+  .nav {padding:15px 0;flex-wrap:wrap}
+  nav {order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:15px}
+  nav a {font-size:12px}
+  .brand-name {font-size:20px}
+  .price {font-size:12px;padding:8px 12px}
+  .hero {padding:55px 0}
+  .hero p {font-size:16px}
+  .services,.why-grid {grid-template-columns:1fr}
+  .section {padding:45px 0}
+  .orbit {width:210px;height:210px}
+  .orbit strong {font-size:115px}
+  .orbit:before {width:250px}
+  .orbit:after {width:240px}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#">
+      <div class="brand-icon">T</div>
+      <div>
+        <div class="brand-name">TIMBEDRA <span>AI</span></div>
+        <small>Haramain LLC Technology Division</small>
+      </div>
+    </a>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="price" href="#contact">Starting at <span>$99</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>Intelligent Solutions.<br><span>Real Business Impact.</span></h1>
+      <p>AI, automation, cloud, and software solutions that help businesses work smarter and grow.</p>
+      <a class="primary-btn" href="#services">Explore Services →</a>
+    </div>
+    <div class="visual">
+      <div class="orbit"><strong>T</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">Practical technology solutions designed to move your business forward.</p>
+
+    <div class="services">
+      <article class="service-card">
+        <div class="service-icon">◉</div>
+        <h3>AI & Automation</h3>
+        <p>AI-powered assistants, customer support, and workflow automation to save time and increase productivity.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">⌘</div>
+        <h3>Software & Digital Solutions</h3>
+        <p>Custom software, CRM, and digital tools tailored to your business needs.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">☁</div>
+        <h3>Cloud Services</h3>
+        <p>Plan, build, and optimize cloud solutions with AWS and Microsoft Azure.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">▣</div>
+        <h3>Web & Digital Presence</h3>
+        <p>Professional websites, web applications, and digital solutions to grow your brand online.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">⚙</div>
+        <h3>Business Technology Integration</h3>
+        <p>Connect your tools and systems with seamless integration and automated workflows.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section cloud">
+  <div class="container">
+    <h2 class="section-title">Cloud Expertise</h2>
+    <p class="section-sub">Cloud solutions built around trusted platforms and your business needs.</p>
+    <div class="partners">
+      <div class="partner">aws <span>☁</span></div>
+      <div class="partner">Microsoft <span>Azure</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="section-title">Why TIMBEDRA AI?</h2>
+    <p class="section-sub">Technology should make business simpler, smarter, and more productive.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>Practical Solutions</h3>
+        <p>Technology focused on real business needs and useful outcomes.</p>
+      </div>
+      <div class="why-card">
+        <h3>Connected Systems</h3>
+        <p>Bring your digital tools and workflows together.</p>
+      </div>
+      <div class="why-card">
+        <h3>Built to Grow</h3>
+        <p>Flexible solutions that can evolve as your business grows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Let's Build Something Smarter</h2>
+    <p>Tell us about your business goals and technology needs.</p>
+    <a class="primary-btn" href="mailto:info@haramainllc.com">Contact Us</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 TIMBEDRA AI. All rights reserved.</span>
+    <span>Haramain LLC Technology Division</span>
+    <a class="domain" href="https://ai.haramainllc.com">◎ ai.haramainllc.com</a>
+  </div>
+</footer>
+</body>
+</html>
