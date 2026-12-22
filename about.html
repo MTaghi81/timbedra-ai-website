@@ -45,6 +45,85 @@ h2{font-size:27px;line-height:1.25;margin:0 0 14px}p{color:#d9e7f8;margin:0 0 14
 footer{border-top:1px solid #00bde9;padding:20px 0;background:#03132d}.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px}.domain{color:var(--cyan);font-weight:800}
 @media(max-width:850px){.nav{flex-wrap:wrap;padding:10px 0}.nav nav{order:3;width:100%;justify-content:center;padding-bottom:8px}.intro-grid{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}.hero{padding:55px 0 40px}}
 @media(max-width:520px){.brand svg{width:48px}.brand-name{font-size:17px}.brand-copy small{font-size:9px}.price{font-size:12px;padding:8px 11px}nav{gap:12px;overflow:auto;justify-content:flex-start}nav a{font-size:12px}.panel{padding:22px}.cloud{grid-template-columns:1fr}h1{font-size:clamp(28px,7vw,36px);letter-spacing:-.8px}}
+
+/* TIMBEDRA AI — unified responsive header */
+header{height:auto;min-height:0}
+header .nav{
+  width:min(1400px,94%);
+  min-height:94px;
+  height:auto;
+  margin-inline:auto;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-areas:"brand price" "menu menu";
+  align-items:center;
+  column-gap:22px;
+  row-gap:8px;
+  padding:10px 0 12px;
+}
+header .nav > .brand{grid-area:brand;min-width:0}
+header .nav > .price{grid-area:price;justify-self:end;flex-shrink:0;margin:0}
+header .nav > nav,
+header .nav > .links{
+  grid-area:menu;
+  width:100%;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px clamp(12px,1.7vw,25px);
+  padding:5px 0 0;
+  overflow:visible;
+}
+header .nav > nav a,
+header .nav > .links a{
+  flex:0 0 auto;
+  white-space:nowrap;
+  line-height:1.35;
+}
+header .nav > nav a.current,
+header .nav > nav a.active,
+header .nav > .links a.current,
+header .nav > .links a.active{
+  color:var(--cyan);
+}
+@media(min-width:1500px){
+  header .nav{
+    grid-template-columns:auto minmax(0,1fr) auto;
+    grid-template-areas:"brand menu price";
+    column-gap:clamp(16px,1.5vw,28px);
+  }
+  header .nav > nav,
+  header .nav > .links{padding:0;gap:clamp(10px,1.15vw,20px)}
+}
+@media(max-width:760px){
+  header .nav{
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"brand price" "menu menu";
+    column-gap:10px;
+    row-gap:10px;
+    padding:9px 0 12px;
+  }
+  header .nav > .brand{gap:8px}
+  header .nav > .brand svg{width:48px;height:48px}
+  header .nav > .brand .brand-copy{padding-left:9px}
+  header .nav > .brand .brand-name{font-size:clamp(15px,3.6vw,20px)}
+  header .nav > .brand .brand-copy small{font-size:clamp(8px,2vw,10px);white-space:normal}
+  header .nav > .price{font-size:clamp(11px,2.7vw,14px);padding:8px 10px}
+  header .nav > nav,
+  header .nav > .links{justify-content:center;gap:8px 14px;padding-top:2px}
+  header .nav > nav a,
+  header .nav > .links a{font-size:12px}
+}
+@media(max-width:390px){
+  header .nav{grid-template-columns:1fr;grid-template-areas:"brand" "price" "menu"}
+  header .nav > .brand{justify-self:center}
+  header .nav > .price{justify-self:center}
+  header .nav > nav,
+  header .nav > .links{gap:7px 12px}
+}
+
 </style>
 </head>
 <body>
@@ -60,8 +139,7 @@ footer{border-top:1px solid #00bde9;padding:20px 0;background:#03132d}.foot{disp
 </svg>
 <div class="brand-copy"><div class="brand-name">TIMBEDRA <b>AI</b></div><small>Haramain LLC Technology Division</small></div>
 </a>
-
-<nav>
+<nav class="links">
   <a href="index.html">Home</a>
   <a href="services.html">Services</a>
   <a href="products.html">Products</a>

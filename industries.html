@@ -1,410 +1,91 @@
-
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Discover how TIMBEDRA AI helps professional services, real estate, retail, contractors and small businesses with intelligent technology solutions.">
-<title>Industries | TIMBEDRA AI</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --navy:#03132d;
-  --cyan:#00eaff;
-  --blue:#087dff;
-  --purple:#a52cff;
-  --white:#f7fbff;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:110px}
-body{
-  margin:0;
-  background:var(--navy);
-  color:var(--white);
-  font-family:Inter,Arial,sans-serif;
-  overflow-x:hidden;
-}
-a{color:inherit;text-decoration:none}
-.shell{width:min(1400px,94%);margin:auto}
-
-/* HEADER */
-header{
-  position:sticky;
-  top:0;
-  z-index:10;
-  background:rgba(2,15,36,.97);
-  border-bottom:1px solid #00cfff88;
-  box-shadow:0 4px 18px #00152c88;
-}
-.nav{
-  min-height:95px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-.brand{display:flex;align-items:center;gap:12px}
-.brand-mark{
-  width:65px;height:65px;
-  display:grid;place-items:center;
-  border:2px solid var(--cyan);
-  border-radius:50%;
-  color:var(--cyan);
-  font-size:39px;
-  font-weight:800;
-  font-style:italic;
-  box-shadow:0 0 16px #00dfff77;
-}
-.brand-copy{
-  border-left:2px solid #dcecff;
-  padding-left:13px;
-}
-.brand-name{
-  font-size:clamp(21px,2.3vw,32px);
-  font-weight:800;
-  font-style:italic;
-  white-space:nowrap;
-}
-.brand-name b{color:var(--cyan)}
-.brand-copy small{font-size:12px;white-space:nowrap}
-.links{
-  display:flex;
-  align-items:center;
-  gap:clamp(12px,2vw,28px);
-}
-.links a{font-size:15px;font-weight:700;white-space:nowrap}
-.links a:hover,.links a.active{color:var(--cyan)}
-.links a.active{
-  border:1px solid var(--cyan);
-  padding:9px 14px;
-  border-radius:25px;
-  box-shadow:0 0 12px #00dfff77;
-}
-.price{
-  padding:11px 18px;
-  border:2px solid var(--purple);
-  border-radius:30px;
-  background:linear-gradient(110deg,#6614dc,#064ac4);
-  font-size:17px;
-  font-weight:800;
-  white-space:nowrap;
-}
-.price b{color:var(--cyan)}
-
-/* HERO */
-.hero{
-  text-align:center;
-  padding:75px 15px 55px;
-  background:
-    radial-gradient(ellipse at 50% 0%,#07538b66,transparent 65%),
-    linear-gradient(180deg,#041b3c,#03132d);
-}
-.eyebrow{
-  display:inline-block;
-  color:var(--cyan);
-  border:1px solid #00dfff88;
-  border-radius:25px;
-  padding:9px 19px;
-  font-size:13px;
-  font-weight:800;
-  letter-spacing:2px;
-  margin-bottom:20px;
-}
-.hero h1{
-  font-size:clamp(38px,5vw,66px);
-  line-height:1.1;
-  margin:0 0 20px;
-  font-weight:800;
-}
-.hero h1 span{color:var(--cyan)}
-.hero p{
-  max-width:780px;
-  margin:auto;
-  font-size:18px;
-  line-height:1.7;
-  color:#d7e9fa;
-}
-
-/* INDUSTRY CARDS */
-.industries{
-  padding:45px 0 65px;
-  background:linear-gradient(180deg,#03132d,#052047);
-}
-.grid{
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Discover how TIMBEDRA AI helps professional services, real estate, retail, contractors and small businesses with intelligent technology solutions."><title>Industries | TIMBEDRA AI</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--navy:#03132d;--cyan:#00eaff;--blue:#087dff;--purple:#a52cff;--white:#f7fbff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--navy);color:var(--white);font-family:Inter,Arial,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}.shell{width:min(1400px,94%);margin:auto}header{position:sticky;top:0;z-index:10;background:rgba(2,15,36,.97);border-bottom:1px solid #00cfff88;box-shadow:0 4px 18px #00152c88}.nav{min-height:95px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:65px;height:65px;display:grid;place-items:center;border:2px solid var(--cyan);border-radius:50%;color:var(--cyan);font-size:39px;font-weight:800;font-style:italic;box-shadow:0 0 16px #00dfff77}.brand-copy{border-left:2px solid #dcecff;padding-left:13px}.brand-name{font-size:clamp(21px,2.3vw,32px);font-weight:800;font-style:italic;white-space:nowrap}.brand-name b{color:var(--cyan)}.brand-copy small{font-size:12px;white-space:nowrap}.links{display:flex;align-items:center;gap:clamp(12px,2vw,28px)}.links a{font-size:15px;font-weight:700;white-space:nowrap}.links a:hover,.links a.active{color:var(--cyan)}.links a.active{border:1px solid var(--cyan);padding:9px 14px;border-radius:25px;box-shadow:0 0 12px #00dfff77}.price{padding:11px 18px;border:2px solid var(--purple);border-radius:30px;background:linear-gradient(110deg,#6614dc,#064ac4);font-size:17px;font-weight:800;white-space:nowrap}.price b{color:var(--cyan)}
+.hero{text-align:center;padding:75px 15px 55px;background:radial-gradient(ellipse at 50% 0%,#07538b66,transparent 65%),linear-gradient(180deg,#041b3c,#03132d)}.eyebrow{display:inline-block;color:var(--cyan);border:1px solid #00dfff88;border-radius:25px;padding:9px 19px;font-size:13px;font-weight:800;letter-spacing:2px;margin-bottom:20px}.hero h1{font-size:clamp(38px,5vw,66px);line-height:1.1;margin:0 0 20px;font-weight:800}.hero h1 span{color:var(--cyan)}.hero p{max-width:780px;margin:auto;font-size:18px;line-height:1.7;color:#d7e9fa}.industries{padding:45px 0 65px;background:linear-gradient(180deg,#03132d,#052047)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px}.card{position:relative;min-height:300px;padding:27px 25px 30px;border:2px solid var(--cyan);border-radius:23px;background:linear-gradient(145deg,#092b50,#03172f);box-shadow:0 0 17px #007dff44,inset 0 0 20px #00bfff10;transition:transform .25s,box-shadow .25s}.card:nth-child(even){border-color:var(--purple);box-shadow:0 0 17px #8b35ff44,inset 0 0 20px #8b35ff10}.card:hover{transform:translateY(-5px);box-shadow:0 0 25px #00dfff66}.industry-photo{width:100%;height:120px;object-fit:cover;object-position:center;display:block;border-radius:12px;margin-bottom:15px;border:1px solid #00dfff88;box-shadow:0 0 12px #007dff55}.card h2{font-size:22px;margin:0 0 13px;line-height:1.25}.card p{color:#dceafa;font-size:15px;line-height:1.65;margin:0 0 17px}.card ul{padding-left:19px;margin:0;color:#c8e8fa;font-size:14px;line-height:1.9}.card li::marker{color:var(--cyan)}.cta-section{text-align:center;padding:65px 20px;background:radial-gradient(ellipse at center,#07538b55,transparent 70%)}.cta-section h2{font-size:clamp(28px,4vw,42px);margin:0 0 15px}.cta-section p{color:#d7e9fa;line-height:1.7;max-width:650px;margin:0 auto 25px}.cta-button{display:inline-block;padding:15px 29px;color:#00182e;background:linear-gradient(100deg,#00c9ec,#00efff);border-radius:35px;font-weight:800;font-size:17px;box-shadow:0 0 22px #00dfff77}footer{border-top:1px solid #00bde9;padding:22px 0;background:#03132d}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;font-size:14px}.domain{color:var(--cyan);font-weight:800}
+/* TIMBEDRA AI — unified responsive header */
+header{height:auto;min-height:0}
+header .nav{
+  width:min(1400px,94%);
+  min-height:94px;
+  height:auto;
+  margin-inline:auto;
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:23px;
-}
-.card{
-  position:relative;
-  min-height:300px;
-  padding:27px 25px 30px;
-  border:2px solid var(--cyan);
-  border-radius:23px;
-  background:linear-gradient(145deg,#092b50,#03172f);
-  box-shadow:0 0 17px #007dff44,inset 0 0 20px #00bfff10;
-  transition:transform .25s,box-shadow .25s;
-}
-.card:nth-child(even){
-  border-color:var(--purple);
-  box-shadow:0 0 17px #8b35ff44,inset 0 0 20px #8b35ff10;
-}
-.card:hover{
-  transform:translateY(-5px);
-  box-shadow:0 0 25px #00dfff66;
-}
-.industry-photo{
-  width:100%;
-  height:120px;
-  object-fit:cover;
-  object-position:center;
-  display:block;
-  border-radius:12px;
-  margin-bottom:15px;
-  border:1px solid #00dfff88;
-  box-shadow:0 0 12px #007dff55;
-}
-.card h2{
-  font-size:22px;
-  margin:0 0 13px;
-  line-height:1.25;
-}
-.card p{
-  color:#dceafa;
-  font-size:15px;
-  line-height:1.65;
-  margin:0 0 17px;
-}
-.card ul{
-  padding-left:19px;
-  margin:0;
-  color:#c8e8fa;
-  font-size:14px;
-  line-height:1.9;
-}
-.card li::marker{color:var(--cyan)}
-
-/* CTA */
-.cta-section{
-  text-align:center;
-  padding:65px 20px;
-  background:radial-gradient(ellipse at center,#07538b55,transparent 70%);
-}
-.cta-section h2{
-  font-size:clamp(28px,4vw,42px);
-  margin:0 0 15px;
-}
-.cta-section p{
-  color:#d7e9fa;
-  line-height:1.7;
-  max-width:650px;
-  margin:0 auto 25px;
-}
-.cta-button{
-  display:inline-block;
-  padding:15px 29px;
-  color:#00182e;
-  background:linear-gradient(100deg,#00c9ec,#00efff);
-  border-radius:35px;
-  font-weight:800;
-  font-size:17px;
-  box-shadow:0 0 22px #00dfff77;
-}
-.cta-button:hover{transform:translateY(-2px)}
-
-/* FOOTER */
-footer{
-  border-top:1px solid #00bde9;
-  padding:22px 0;
-  background:#03132d;
-}
-.foot{
-  display:flex;
-  justify-content:space-between;
+  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-areas:"brand price" "menu menu";
   align-items:center;
-  gap:15px;
+  column-gap:22px;
+  row-gap:8px;
+  padding:10px 0 12px;
+}
+header .nav > .brand{grid-area:brand;min-width:0}
+header .nav > .price{grid-area:price;justify-self:end;flex-shrink:0;margin:0}
+header .nav > nav,
+header .nav > .links{
+  grid-area:menu;
+  width:100%;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
   flex-wrap:wrap;
-  font-size:14px;
+  gap:8px clamp(12px,1.7vw,25px);
+  padding:5px 0 0;
+  overflow:visible;
 }
-.domain{color:var(--cyan);font-weight:800}
-
-@media(max-width:1250px){
-  .nav{flex-wrap:wrap;padding:12px 0}
-  .links{order:3;width:100%;justify-content:center;padding:8px 0}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+header .nav > nav a,
+header .nav > .links a{
+  flex:0 0 auto;
+  white-space:nowrap;
+  line-height:1.35;
 }
-@media(max-width:650px){
-  .brand-mark{width:48px;height:48px;font-size:29px}
-  .brand-name{font-size:19px}
-  .brand-copy small{font-size:9px}
-  .price{font-size:13px;padding:9px 12px}
-  .links{justify-content:flex-start;overflow-x:auto;gap:17px}
-  .links a{font-size:13px}
-  .grid{grid-template-columns:1fr}
-  .card{min-height:auto}
-  .hero{padding-top:50px}
-  .foot{justify-content:center;text-align:center}
+header .nav > nav a.current,
+header .nav > nav a.active,
+header .nav > .links a.current,
+header .nav > .links a.active{
+  color:var(--cyan);
 }
-</style>
-</head>
+@media(min-width:1500px){
+  header .nav{
+    grid-template-columns:auto minmax(0,1fr) auto;
+    grid-template-areas:"brand menu price";
+    column-gap:clamp(16px,1.5vw,28px);
+  }
+  header .nav > nav,
+  header .nav > .links{padding:0;gap:clamp(10px,1.15vw,20px)}
+}
+@media(max-width:760px){
+  header .nav{
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"brand price" "menu menu";
+    column-gap:10px;
+    row-gap:10px;
+    padding:9px 0 12px;
+  }
+  header .nav > .brand{gap:8px}
+  header .nav > .brand svg{width:48px;height:48px}
+  header .nav > .brand .brand-copy{padding-left:9px}
+  header .nav > .brand .brand-name{font-size:clamp(15px,3.6vw,20px)}
+  header .nav > .brand .brand-copy small{font-size:clamp(8px,2vw,10px);white-space:normal}
+  header .nav > .price{font-size:clamp(11px,2.7vw,14px);padding:8px 10px}
+  header .nav > nav,
+  header .nav > .links{justify-content:center;gap:8px 14px;padding-top:2px}
+  header .nav > nav a,
+  header .nav > .links a{font-size:12px}
+}
+@media(max-width:390px){
+  header .nav{grid-template-columns:1fr;grid-template-areas:"brand" "price" "menu"}
+  header .nav > .brand{justify-self:center}
+  header .nav > .price{justify-self:center}
+  header .nav > nav,
+  header .nav > .links{gap:7px 12px}
+}
 
-<body>
 
-<header>
-<div class="shell nav">
-  <a class="brand" href="index.html">
-    <div class="brand-mark">T</div>
-    <div class="brand-copy">
-      <div class="brand-name">TIMBEDRA <b>AI</b></div>
-      <small>Haramain LLC Technology Division</small>
-    </div>
-  </a>
-
-
-<nav class="links">
-  <a href="index.html">Home</a>
-  <a href="services.html">Services</a>
-  <a href="products.html">Products</a>
-  <a href="about.html">About</a>
-  <a href="industries.html" class="active">Industries</a>
-  <a href="pricing.html">Pricing</a>
-  <a href="contact.html">Contact</a>
-</nav>
-  <a class="price" href="pricing.html">Starting at <b>$99</b></a>
-</div>
-</header>
-
-<main>
-
-<section class="hero">
-  <div class="eyebrow">WHO WE SERVE</div>
-  <h1>Technology for Every<br><span>Business Journey.</span></h1>
-  <p>
-    Every industry has different challenges. TIMBEDRA AI delivers
-    practical AI, automation, software and cloud solutions designed
-    around the way your business works.
-  </p>
-</section>
-
-<section class="industries">
-<div class="shell">
-<div class="grid">
-
-<article class="card">
-  <img class="industry-photo" src="industry-professional-services.webp" alt="Professional Services">
-  <h2>Professional Services</h2>
-  <p>
-    Help professional firms improve client communication,
-    streamline daily operations and spend more time on valuable work.
-  </p>
-  <ul>
-    <li>AI-powered client assistance</li>
-    <li>Appointment and inquiry automation</li>
-    <li>Customer relationship management</li>
-    <li>Document and workflow solutions</li>
-  </ul>
-</article>
-
-<article class="card">
-  <escape><img class="industry-photo" src="industry-real-estate.webp" alt="Real estate"></escape>
-  <h2>Real Estate</h2>
-  <p>
-    Support real estate professionals with faster lead response,
-    organized client information and more efficient follow-up.
-  </p>
-  <ul>
-    <li>Automated property inquiries</li>
-    <li>Lead capture and follow-up</li>
-    <li>Appointment scheduling workflows</li>
-    <li>CRM and business integration</li>
-  </ul>
-</article>
-
-<article class="card">
-  <escape><img class="industry-photo" src="industry-retail-ecommerce.webp" alt="Retail and e-commerce"></escape>
-  <h2>Retail &amp; E-commerce</h2>
-  <p>
-    Improve customer experiences and connect business processes
-    across online stores and retail operations.
-  </p>
-  <ul>
-    <li>AI customer support assistants</li>
-    <li>Order inquiry workflows</li>
-    <li>Website and online store solutions</li>
-    <li>Business process automation</li>
-  </ul>
-</article>
-
-<article class="card">
-  <escape><img class="industry-photo" src="industry-home-services.webp" alt="Home services and contractors"></escape>
-  <h2>Home Services &amp; Contractors</h2>
-  <p>
-    Help service businesses manage incoming requests,
-    organize appointments and keep customers informed.
-  </p>
-  <ul>
-    <li>24/7 inquiry handling solutions</li>
-    <li>Service request management</li>
-    <li>Scheduling and follow-up automation</li>
-    <li>Customer management tools</li>
-  </ul>
-</article>
-
-<article class="card">
-  <escape><img class="industry-photo" src="industry-small-business.webp" alt="Small businesses and startups"></escape>
-  <h2>Small Businesses &amp; Startups</h2>
-  <p>
-    Give growing businesses access to practical technology
-    that supports their operations without unnecessary complexity.
-  </p>
-  <ul>
-    <li>Business websites and applications</li>
-    <li>AI assistants and automation</li>
-    <li>CRM and custom digital tools</li>
-    <li>Cloud solutions with AWS and Azure</li>
-  </ul>
-</article>
-
-<article class="card">
-  <img class="industry-photo" src="industry-growing-digital-businesses.webp" alt="Growing Digital Businesses">
-  <h2>Growing Digital Businesses</h2>
-  <p>
-    Support businesses building or expanding their digital
-    operations with connected and scalable technology.
-  </p>
-  <ul>
-    <li>Cloud planning and implementation</li>
-    <li>Application integration</li>
-    <li>Digital workflow improvements</li>
-    <li>Technology consulting</li>
-  </ul>
-</article>
-
-</div>
-</div>
-</section>
-
-<section class="cta-section">
-  <h2>Your Industry. <span style="color:#00eaff">Our Technology.</span></h2>
-  <p>
-    Have a business challenge that needs a smarter solution?
-    Tell us about your goals and let's explore the right technology
-    for your business.
-  </p>
-  <a class="cta-button" href="contact.html">Request a Consultation →</a>
-</section>
-
-</main>
-
-<footer>
-<div class="shell foot">
-  <span>© 2026 TIMBEDRA AI. All rights reserved.</span>
-  <span>Haramain LLC Technology Division</span>
-  <a class="domain" href="https://ai.haramainllc.com">◎ ai.haramainllc.com</a>
-</div>
-</footer>
-
-</body>
-</html>
+</style></head><body><header><div class="shell nav"><a class="brand" href="index.html"><div class="brand-mark">T</div><div class="brand-copy"><div class="brand-name">TIMBEDRA <b>AI</b></div><small>Haramain LLC Technology Division</small></div></a><nav class="links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="about.html">About</a><a href="industries.html" class="active">Industries</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav><a class="price" href="pricing.html">Starting at <b>$99</b></a></div></header><main><section class="hero"><div class="eyebrow">WHO WE SERVE</div><h1>Technology for Every<br><span>Business Journey.</span></h1><p>Every industry has different challenges. TIMBEDRA AI delivers practical AI, automation, software and cloud solutions designed around the way your business works.</p></section><section class="industries"><div class="shell"><div class="grid">
+<article class="card"><img class="industry-photo" src="industry-professional-services.webp" alt="Professional Services"><h2>Professional Services</h2><p>Help professional firms improve client communication, streamline daily operations and spend more time on valuable work.</p><ul><li>AI-powered client assistance</li><li>Appointment and inquiry automation</li><li>Customer relationship management</li><li>Document and workflow solutions</li></ul></article>
+<article class="card"><img class="industry-photo" src="industry-real-estate.webp" alt="Real Estate"><h2>Real Estate</h2><p>Support real estate professionals with faster lead response, organized client information and more efficient follow-up.</p><ul><li>Automated property inquiries</li><li>Lead capture and follow-up</li><li>Appointment scheduling workflows</li><li>CRM and business integration</li></ul></article>
+<article class="card"><img class="industry-photo" src="industry-retail-ecommerce.webp" alt="Retail and E-commerce"><h2>Retail &amp; E-commerce</h2><p>Improve customer experiences and connect business processes across online stores and retail operations.</p><ul><li>AI customer support assistants</li><li>Order inquiry workflows</li><li>Website and online store solutions</li><li>Business process automation</li></ul></article>
+<article class="card"><img class="industry-photo" src="industry-home-services.webp" alt="Home Services and Contractors"><h2>Home Services &amp; Contractors</h2><p>Help service businesses manage incoming requests, organize appointments and keep customers informed.</p><ul><li>24/7 inquiry handling solutions</li><li>Service request management</li><li>Scheduling and follow-up automation</li><li>Customer management tools</li></ul></article>
+<article class="card"><img class="industry-photo" src="industry-small-business.webp" alt="Small Businesses and Startups"><h2>Small Businesses &amp; Startups</h2><p>Give growing businesses access to practical technology that supports their operations without unnecessary complexity.</p><ul><li>Business websites and applications</li><li>AI assistants and automation</li><li>CRM and custom digital tools</li><li>Cloud solutions with AWS and Azure</li></ul></article>
+<article class="card"><img class="industry-photo" src="industry-growing-digital-businesses.webp" alt="Growing Digital Businesses"><h2>Growing Digital Businesses</h2><p>Support businesses building or expanding their digital operations with connected and scalable technology.</p><ul><li>Cloud planning and implementation</li><li>Application integration</li><li>Digital workflow improvements</li><li>Technology consulting</li></ul></article>
+</div></div></section><section class="cta-section"><h2>Your Industry. <span style="color:#00eaff">Our Technology.</span></h2><p>Have a business challenge that needs a smarter solution? Tell us about your goals and let's explore the right technology for your business.</p><a class="cta-button" href="contact.html">Request a Consultation →</a></section></main><footer><div class="shell foot"><span>© 2026 TIMBEDRA AI. All rights reserved.</span><span>Haramain LLC Technology Division</span><a class="domain" href="https://ai.haramainllc.com">◎ ai.haramainllc.com</a></div></footer></body></html>

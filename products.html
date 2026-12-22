@@ -40,6 +40,85 @@ h1{font-size:clamp(32px,4.1vw,54px);line-height:1.14;margin:13px auto 18px;lette
 footer{border-top:1px solid #00bde9;padding:20px 0;background:#03132d}.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px}.domain{color:var(--cyan);font-weight:800}
 @media(max-width:1050px){.nav{flex-wrap:wrap;padding:10px 0}.nav nav{order:3;width:100%;justify-content:center;padding-bottom:8px}.grid{grid-template-columns:1fr}.hero{padding:55px 0 40px}.price{margin-left:auto}}
 @media(max-width:520px){.shell{width:92%}.brand svg{width:48px}.brand-name{font-size:17px}.brand-copy small{font-size:9px}.price{font-size:12px;padding:8px 11px}nav{gap:12px;overflow:auto;justify-content:flex-start}nav a{font-size:12px}.product{padding:22px}.product h2{font-size:22px}h1{font-size:clamp(32px,8.5vw,42px);padding:0 4px}}
+
+/* TIMBEDRA AI — unified responsive header */
+header{height:auto;min-height:0}
+header .nav{
+  width:min(1400px,94%);
+  min-height:94px;
+  height:auto;
+  margin-inline:auto;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-areas:"brand price" "menu menu";
+  align-items:center;
+  column-gap:22px;
+  row-gap:8px;
+  padding:10px 0 12px;
+}
+header .nav > .brand{grid-area:brand;min-width:0}
+header .nav > .price{grid-area:price;justify-self:end;flex-shrink:0;margin:0}
+header .nav > nav,
+header .nav > .links{
+  grid-area:menu;
+  width:100%;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px clamp(12px,1.7vw,25px);
+  padding:5px 0 0;
+  overflow:visible;
+}
+header .nav > nav a,
+header .nav > .links a{
+  flex:0 0 auto;
+  white-space:nowrap;
+  line-height:1.35;
+}
+header .nav > nav a.current,
+header .nav > nav a.active,
+header .nav > .links a.current,
+header .nav > .links a.active{
+  color:var(--cyan);
+}
+@media(min-width:1500px){
+  header .nav{
+    grid-template-columns:auto minmax(0,1fr) auto;
+    grid-template-areas:"brand menu price";
+    column-gap:clamp(16px,1.5vw,28px);
+  }
+  header .nav > nav,
+  header .nav > .links{padding:0;gap:clamp(10px,1.15vw,20px)}
+}
+@media(max-width:760px){
+  header .nav{
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"brand price" "menu menu";
+    column-gap:10px;
+    row-gap:10px;
+    padding:9px 0 12px;
+  }
+  header .nav > .brand{gap:8px}
+  header .nav > .brand svg{width:48px;height:48px}
+  header .nav > .brand .brand-copy{padding-left:9px}
+  header .nav > .brand .brand-name{font-size:clamp(15px,3.6vw,20px)}
+  header .nav > .brand .brand-copy small{font-size:clamp(8px,2vw,10px);white-space:normal}
+  header .nav > .price{font-size:clamp(11px,2.7vw,14px);padding:8px 10px}
+  header .nav > nav,
+  header .nav > .links{justify-content:center;gap:8px 14px;padding-top:2px}
+  header .nav > nav a,
+  header .nav > .links a{font-size:12px}
+}
+@media(max-width:390px){
+  header .nav{grid-template-columns:1fr;grid-template-areas:"brand" "price" "menu"}
+  header .nav > .brand{justify-self:center}
+  header .nav > .price{justify-self:center}
+  header .nav > nav,
+  header .nav > .links{gap:7px 12px}
+}
+
 </style>
 </head>
 <body>
@@ -55,8 +134,7 @@ footer{border-top:1px solid #00bde9;padding:20px 0;background:#03132d}.foot{disp
 </svg>
 <div class="brand-copy"><div class="brand-name">TIMBEDRA <b>AI</b></div><small>Haramain LLC Technology Division</small></div>
 </a>
-
-<nav>
+<nav class="links">
   <a href="index.html">Home</a>
   <a href="services.html">Services</a>
   <a class="current" href="products.html">Products</a>
@@ -75,7 +153,7 @@ footer{border-top:1px solid #00bde9;padding:20px 0;background:#03132d}.foot{disp
 <article class="product"><div class="product-top"><div class="icon">▦</div><span class="status planned">Planned</span></div><h2>TIMBEDRA CRM</h2><p>A planned customer relationship solution to help small businesses organize customer details, conversations and follow-up activity.</p><ul><li>Customer information management</li><li>Lead and inquiry tracking</li><li>Follow-up and activity visibility</li></ul><p class="sub">Planned product. Features may change during development.</p></article>
 <article class="product"><div class="product-top"><div class="icon">☁</div><span class="status planned">Planned</span></div><h2>TIMBEDRA Cloud</h2><p>A cloud solutions offering focused on helping businesses plan, deploy and improve cloud environments using suitable platforms.</p><ul><li>AWS and Microsoft Azure guidance</li><li>Cloud setup and migration planning</li><li>Resource and cost optimization</li></ul><p class="sub">Service offering under planning; scope is confirmed per project.</p></article>
 </section>
-<section class="shell bottom-cta" id="contact"><h2>Looking for a solution for your business?</h2><p>Tell us about your goals and we can discuss the right approach.</p><a class="cta" href="index.html#contact">Contact TIMBEDRA AI →</a></section>
+<section class="shell bottom-cta" id="contact"><h2>Looking for a solution for your business?</h2><p>Tell us about your goals and we can discuss the right approach.</p><a class="cta" href="contact.html">Contact TIMBEDRA AI →</a></section>
 </main>
 <footer><div class="shell foot"><span>© 2026 TIMBEDRA AI. All rights reserved.</span><span>Haramain LLC Technology Division</span><a class="domain" href="https://ai.haramainllc.com">ai.haramainllc.com</a></div></footer>
 </body></html>

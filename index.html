@@ -18,6 +18,85 @@ footer{border-top:1px solid #00bde9;padding:20px 0 25px;background:#03132d}.foot
 @media(max-width:1120px){header{height:auto}.nav{min-height:95px;flex-wrap:wrap;padding:8px 0}.links{order:3;width:100%;justify-content:center;padding-bottom:8px}.hero-grid{grid-template-columns:1fr .8fr}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.card{min-height:215px}}
 @media(max-width:720px){.nav{justify-content:center}.brand{margin-right:auto}.brand svg{width:62px;height:60px}.brand-copy{padding-left:9px}.brand-name{font-size:19px}.brand-copy small{font-size:10px}.price{font-size:14px;padding:9px 12px}.links{justify-content:flex-start;overflow-x:auto;gap:16px}.links a{font-size:13px}.hero{padding-top:24px}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:0 2%}.hero h1{font-size:clamp(39px,9vw,57px);letter-spacing:-1.4px}.hero-emblem{width:min(310px,80%)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card{min-height:210px;padding:14px}.divider{display:none}.cred{justify-content:center}.foot{justify-content:center;text-align:center}}
 @media(max-width:430px){.cards{grid-template-columns:1fr}.card{min-height:180px}.brand svg{width:48px}.brand-name{font-size:16px}.brand-copy small{font-size:9px}}
+
+/* TIMBEDRA AI — unified responsive header */
+header{height:auto;min-height:0}
+header .nav{
+  width:min(1400px,94%);
+  min-height:94px;
+  height:auto;
+  margin-inline:auto;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-areas:"brand price" "menu menu";
+  align-items:center;
+  column-gap:22px;
+  row-gap:8px;
+  padding:10px 0 12px;
+}
+header .nav > .brand{grid-area:brand;min-width:0}
+header .nav > .price{grid-area:price;justify-self:end;flex-shrink:0;margin:0}
+header .nav > nav,
+header .nav > .links{
+  grid-area:menu;
+  width:100%;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px clamp(12px,1.7vw,25px);
+  padding:5px 0 0;
+  overflow:visible;
+}
+header .nav > nav a,
+header .nav > .links a{
+  flex:0 0 auto;
+  white-space:nowrap;
+  line-height:1.35;
+}
+header .nav > nav a.current,
+header .nav > nav a.active,
+header .nav > .links a.current,
+header .nav > .links a.active{
+  color:var(--cyan);
+}
+@media(min-width:1500px){
+  header .nav{
+    grid-template-columns:auto minmax(0,1fr) auto;
+    grid-template-areas:"brand menu price";
+    column-gap:clamp(16px,1.5vw,28px);
+  }
+  header .nav > nav,
+  header .nav > .links{padding:0;gap:clamp(10px,1.15vw,20px)}
+}
+@media(max-width:760px){
+  header .nav{
+    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-areas:"brand price" "menu menu";
+    column-gap:10px;
+    row-gap:10px;
+    padding:9px 0 12px;
+  }
+  header .nav > .brand{gap:8px}
+  header .nav > .brand svg{width:48px;height:48px}
+  header .nav > .brand .brand-copy{padding-left:9px}
+  header .nav > .brand .brand-name{font-size:clamp(15px,3.6vw,20px)}
+  header .nav > .brand .brand-copy small{font-size:clamp(8px,2vw,10px);white-space:normal}
+  header .nav > .price{font-size:clamp(11px,2.7vw,14px);padding:8px 10px}
+  header .nav > nav,
+  header .nav > .links{justify-content:center;gap:8px 14px;padding-top:2px}
+  header .nav > nav a,
+  header .nav > .links a{font-size:12px}
+}
+@media(max-width:390px){
+  header .nav{grid-template-columns:1fr;grid-template-areas:"brand" "price" "menu"}
+  header .nav > .brand{justify-self:center}
+  header .nav > .price{justify-self:center}
+  header .nav > nav,
+  header .nav > .links{gap:7px 12px}
+}
+
 </style>
 </head>
 <body>
@@ -35,13 +114,13 @@ footer{border-top:1px solid #00bde9;padding:20px 0 25px;background:#03132d}.foot
 <div class="brand-copy"><div class="brand-name">TIMBEDRA <b>AI</b></div><small>Haramain LLC Technology Division</small></div>
 </a>
 <nav class="links">
-<a href="index.html">Home</a>
-<a href="services.html">Services</a>
-<a href="products.html">Products</a>
-<a href="about.html">About</a>
-<a href="industries.html">Industries</a>
-<a href="pricing.html">Pricing</a>
-<a href="contact.html">Contact</a>
+  <a class="active" href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="products.html">Products</a>
+  <a href="about.html">About</a>
+  <a href="industries.html">Industries</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="contact.html">Contact</a>
 </nav>
 <a class="price" href="pricing.html">Starting at <b>$99</b></a>
 </div></header>
