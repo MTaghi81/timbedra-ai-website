@@ -1,0 +1,445 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore flexible project pricing for AI, automation, software, cloud and digital solutions from TIMBEDRA AI.">
+<title>Pricing | TIMBEDRA AI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy:#03132d;
+  --cyan:#00eaff;
+  --blue:#087dff;
+  --purple:#a52cff;
+  --white:#f7fbff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{
+  margin:0;
+  background:var(--navy);
+  color:var(--white);
+  font-family:Inter,Arial,sans-serif;
+}
+a{color:inherit;text-decoration:none}
+.shell{width:min(1400px,94%);margin:auto}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:rgba(2,15,36,.97);
+  border-bottom:1px solid #00cfff88;
+  box-shadow:0 4px 18px #00152c88;
+}
+.nav{
+  min-height:95px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{
+  width:65px;height:65px;
+  display:grid;place-items:center;
+  border:2px solid var(--cyan);
+  border-radius:50%;
+  color:var(--cyan);
+  font-size:39px;
+  font-weight:800;
+  font-style:italic;
+  box-shadow:0 0 16px #00dfff77;
+}
+.brand-copy{border-left:2px solid #dcecff;padding-left:13px}
+.brand-name{
+  font-size:clamp(21px,2.3vw,32px);
+  font-weight:800;
+  font-style:italic;
+  white-space:nowrap;
+}
+.brand-name b{color:var(--cyan)}
+.brand-copy small{font-size:12px;white-space:nowrap}
+.links{display:flex;align-items:center;gap:clamp(12px,2vw,25px)}
+.links a{font-size:15px;font-weight:700;white-space:nowrap}
+.links a:hover,.links a.active{color:var(--cyan)}
+.links a.active{
+  border:1px solid var(--cyan);
+  padding:9px 14px;
+  border-radius:25px;
+  box-shadow:0 0 12px #00dfff77;
+}
+.price{
+  padding:11px 18px;
+  border:2px solid var(--purple);
+  border-radius:30px;
+  background:linear-gradient(110deg,#6614dc,#064ac4);
+  font-size:17px;
+  font-weight:800;
+  white-space:nowrap;
+}
+.price b{color:var(--cyan)}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:70px 15px 55px;
+  background:
+    radial-gradient(ellipse at 50% 0%,#07538b66,transparent 65%),
+    linear-gradient(180deg,#041b3c,#03132d);
+}
+.eyebrow{
+  display:inline-block;
+  color:var(--cyan);
+  border:1px solid #00dfff88;
+  border-radius:25px;
+  padding:9px 19px;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:20px;
+}
+.hero h1{
+  font-size:clamp(38px,5vw,65px);
+  line-height:1.1;
+  margin:0 0 20px;
+  font-weight:800;
+}
+.hero h1 span{color:var(--cyan)}
+.hero p{
+  max-width:760px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.7;
+  color:#d7e9fa;
+}
+
+/* PRICING */
+.pricing{
+  padding:35px 0 65px;
+  background:linear-gradient(180deg,#03132d,#052047);
+}
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+  align-items:stretch;
+}
+.plan{
+  position:relative;
+  padding:30px 25px;
+  border:2px solid var(--cyan);
+  border-radius:23px;
+  background:linear-gradient(145deg,#092b50,#03172f);
+  box-shadow:0 0 17px #007dff44;
+  display:flex;
+  flex-direction:column;
+}
+.plan:nth-child(even){
+  border-color:var(--purple);
+  box-shadow:0 0 17px #8b35ff44;
+}
+.plan h2{
+  font-size:23px;
+  margin:0 0 12px;
+}
+.plan .description{
+  color:#d7e9fa;
+  line-height:1.6;
+  font-size:14px;
+  min-height:65px;
+}
+.amount{
+  font-size:36px;
+  font-weight:800;
+  color:var(--cyan);
+  margin:15px 0 5px;
+}
+.amount small{
+  font-size:14px;
+  color:#d7e9fa;
+  font-weight:500;
+}
+.plan ul{
+  padding-left:20px;
+  margin:20px 0 25px;
+  color:#dceafa;
+  font-size:14px;
+  line-height:2;
+  flex:1;
+}
+.plan li::marker{color:var(--cyan)}
+.plan-button{
+  display:block;
+  text-align:center;
+  padding:13px 15px;
+  border:1px solid var(--cyan);
+  border-radius:28px;
+  color:var(--cyan);
+  font-weight:800;
+  transition:.2s;
+}
+.plan-button:hover{
+  background:var(--cyan);
+  color:#00182e;
+}
+.plan.featured{
+  border-color:var(--cyan);
+  box-shadow:0 0 25px #00dfff55;
+  transform:translateY(-8px);
+}
+.featured-label{
+  display:inline-block;
+  color:var(--cyan);
+  border:1px solid #00dfff88;
+  border-radius:20px;
+  padding:6px 12px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1px;
+  margin-bottom:15px;
+  width:max-content;
+}
+
+/* NOTE */
+.pricing-note{
+  text-align:center;
+  max-width:850px;
+  margin:45px auto 0;
+  padding:22px;
+  border:1px solid #00dfff66;
+  border-radius:17px;
+  background:#061d3a;
+}
+.pricing-note h3{
+  color:var(--cyan);
+  margin:0 0 10px;
+}
+.pricing-note p{
+  color:#d7e9fa;
+  font-size:14px;
+  line-height:1.7;
+  margin:0;
+}
+
+/* CTA */
+.cta-section{
+  text-align:center;
+  padding:65px 20px;
+  background:radial-gradient(ellipse at center,#07538b55,transparent 70%);
+}
+.cta-section h2{
+  font-size:clamp(28px,4vw,42px);
+  margin:0 0 15px;
+}
+.cta-section h2 span{color:var(--cyan)}
+.cta-section p{
+  color:#d7e9fa;
+  line-height:1.7;
+  max-width:650px;
+  margin:0 auto 25px;
+}
+.cta-button{
+  display:inline-block;
+  padding:15px 29px;
+  color:#00182e;
+  background:linear-gradient(100deg,#00c9ec,#00efff);
+  border-radius:35px;
+  font-weight:800;
+  font-size:17px;
+  box-shadow:0 0 22px #00dfff77;
+}
+
+/* FOOTER */
+footer{
+  border-top:1px solid #00bde9;
+  padding:22px 0;
+  background:#03132d;
+}
+.foot{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+  font-size:14px;
+}
+.domain{color:var(--cyan);font-weight:800}
+
+@media(max-width:1050px){
+  .nav{flex-wrap:wrap;padding:12px 0}
+  .links{
+    order:3;
+    width:100%;
+    justify-content:center;
+    padding:8px 0;
+  }
+  .pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .plan.featured{transform:none}
+}
+@media(max-width:650px){
+  .brand-mark{width:48px;height:48px;font-size:29px}
+  .brand-name{font-size:19px}
+  .brand-copy small{font-size:9px}
+  .price{font-size:13px;padding:9px 12px}
+  .links{justify-content:flex-start;overflow-x:auto;gap:17px}
+  .links a{font-size:13px}
+  .pricing-grid{grid-template-columns:1fr}
+  .plan{padding:25px 20px}
+  .hero{padding-top:50px}
+  .foot{justify-content:center;text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="shell nav">
+
+  <a class="brand" href="index.html">
+    <div class="brand-mark">T</div>
+    <div class="brand-copy">
+      <div class="brand-name">TIMBEDRA <b>AI</b></div>
+      <small>Haramain LLC Technology Division</small>
+    </div>
+  </a>
+
+  <nav class="links">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="industries.html">Industries</a>
+    <a href="pricing.html" class="active">Pricing</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <a class="price" href="contact.html">Starting at <b>$99</b></a>
+
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">SIMPLE &amp; FLEXIBLE PRICING</div>
+  <h1>Technology That Fits<br><span>Your Business Budget.</span></h1>
+  <p>
+    Every business has different needs. Choose a starting point
+    and let us build a solution around your goals, requirements
+    and project scope.
+  </p>
+</section>
+
+<section class="pricing">
+<div class="shell">
+
+<div class="pricing-grid">
+
+  <article class="plan">
+    <h2>Starter Solutions</h2>
+    <p class="description">
+      Practical digital solutions for individuals,
+      entrepreneurs and small businesses.
+    </p>
+    <div class="amount">$99+ <small>/ project</small></div>
+
+    <ul>
+      <li>Basic website and digital solutions</li>
+      <li>Simple workflow automation</li>
+      <li>Initial technology setup</li>
+      <li>Project-based assistance</li>
+    </ul>
+
+    <a class="plan-button" href="contact.html">
+      Get Started →
+    </a>
+  </article>
+
+  <article class="plan featured">
+    <div class="featured-label">FLEXIBLE BUSINESS SOLUTIONS</div>
+    <h2>Business Solutions</h2>
+    <p class="description">
+      Connected technology and automation
+      designed around your business operations.
+    </p>
+    <div class="amount">Custom <small>quote</small></div>
+
+    <ul>
+      <li>AI assistants and automation</li>
+      <li>CRM and business applications</li>
+      <li>System and platform integration</li>
+      <li>Customized digital workflows</li>
+    </ul>
+
+    <a class="plan-button" href="contact.html">
+      Request a Quote →
+    </a>
+  </article>
+
+  <article class="plan">
+    <h2>Advanced Solutions</h2>
+    <p class="description">
+      Advanced cloud, software and technology
+      projects for more complex requirements.
+    </p>
+    <div class="amount">Custom <small>quote</small></div>
+
+    <ul>
+      <li>AWS and Microsoft Azure solutions</li>
+      <li>Custom software development</li>
+      <li>Cloud planning and implementation</li>
+      <li>Advanced system integration</li>
+    </ul>
+
+    <a class="plan-button" href="contact.html">
+      Discuss Your Project →
+    </a>
+  </article>
+
+</div>
+
+<div class="pricing-note">
+  <h3>Transparent Project-Based Pricing</h3>
+  <p>
+    The $99 starting price is an entry point for eligible
+    starter projects, not a monthly subscription or a fixed
+    price for every service. Final pricing depends on project
+    requirements, features, complexity and implementation scope.
+    Any recurring fees will be discussed before an agreement.
+  </p>
+</div>
+
+</div>
+</section>
+
+<section class="cta-section">
+  <h2>Have a Project in <span>Mind?</span></h2>
+  <p>
+    Tell us what you need. We will review your requirements
+    and help identify a practical solution and suitable quote.
+  </p>
+  <a class="cta-button" href="contact.html">
+    Request Your Custom Quote →
+  </a>
+</section>
+
+</main>
+
+<footer>
+<div class="shell foot">
+  <span>© 2026 TIMBEDRA AI. All rights reserved.</span>
+  <span>Haramain LLC Technology Division</span>
+  <a class="domain" href="https://ai.haramainllc.com">◎ ai.haramainllc.com</a>
+</div>
+</footer>
+
+</body>
+</html>
